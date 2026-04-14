@@ -1,0 +1,10 @@
+[project]
+name = "nova_saas"
+version = "0.0.1"
+description = "nova_saas for NOVA ERP"
+requires-python = ">=3.10"
+dependencies = []
+
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
